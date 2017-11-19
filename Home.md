@@ -8,3 +8,4 @@ This preliminary design focused on developing the chair's mobile base. The base 
 
 1. Structure
 2. 
+3. 
