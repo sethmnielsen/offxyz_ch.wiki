@@ -11,6 +11,6 @@ This preliminary design focused on developing an autonomously navigating base fo
 3. Controller Software
 4. Navigation Software
 
-Subsystems 1-3 reached a satisfactory level of completion for the scope of this inital prototype. The Navigation subsystem is not complete. 
+For the scope of the inital prototype, subsystems 1-3 reached a satisfactory level of completion. The Navigation subsystem was not completed. 
 
 Information about each subsystem can be found under the Pages sidebar on the right.
