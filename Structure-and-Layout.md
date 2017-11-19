@@ -1,5 +1,3 @@
-# Design Goals
-
 The base was designed to be strong, stable, and mobile. 
 
 ![Base Isometric View](https://github.com/sethmnielsen/offxyz_ch/blob/master/wiki_imgs/baseisometric.png)
