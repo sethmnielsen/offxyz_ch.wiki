@@ -17,7 +17,7 @@
 ## Sensors
 * [Intel RealSense R200 Depth Camera](https://software.intel.com/en-us/realsense/previous) (requires USB 3.0)
 * [Adafruit IMU BNO055](https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/overview)
-   * I had better results connecting the IMU directly to the Jetson rather than the Teensy. Use [this](http://www.jetsonhacks.com/2015/07/01/bosch-imu-under-ros-on-nvidia-jetson-tk1/) JetsonHacks tutorial. I only had to implement a fix found in the comment by Nick Fragale on that page. Also, change I2CBus=1 to I2CBus=0 in the same file (this also means wiring the IMU to the Orbitty's I2C 0 pins; see Orbitty datasheet).
+   * Note: I had better results connecting the IMU directly to the Jetson rather than the Teensy. Use [this](http://www.jetsonhacks.com/2015/07/01/bosch-imu-under-ros-on-nvidia-jetson-tk1/) JetsonHacks tutorial. I had to implement a fix found in the comment by Nick Fragale on that page, and I changed I2CBus=1 to I2CBus=0 in the same file. Connect the IMU's SCL and SDA pins to pins 11 (I2C CLK) and 12 (I2C SDA) on the Orbitty board, respectively.
 * [RPLIDAR A2 Laser Scanner](http://www.robotshop.com/en/rplidar-a2-360-laser-scanner.html)
    * [rplidar ROS](http://wiki.ros.org/rplidar) package
    * [Good tutorial](https://github.com/robopeak/rplidar_ros/wiki) on how to use it with ROS
