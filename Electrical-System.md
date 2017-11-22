@@ -7,5 +7,13 @@
 * [Orbitty Carrier Board for Jetson TX1/2](http://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/)
 * [Intel RealSense R200 Depth Camera](https://software.intel.com/en-us/realsense/previous)
 * [Adafruit IMU BNO055](https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/overview)
+* Two [XBee 1mW Wire Antenna - Series 1 (802.15.4)](https://www.sparkfun.com/products/8665)
+   * [Tutorial](https://learn.sparkfun.com/tutorials/exploring-xbees-and-xctu) on how to configure and use XBees
+* [SparkFun XBee Explorer Regulated](https://www.sparkfun.com/products/11373)
+* [SparkFun XBee Explorer Dongle](https://www.sparkfun.com/products/11697)
+* [SparkFun Logic Level Converter](https://www.sparkfun.com/products/12009)
+* [RPLIDAR A2 Laser Scanner](http://www.robotshop.com/en/rplidar-a2-360-laser-scanner.html)
+   * [rplidar ROS](wiki.ros.org/rplidar) package
+   * [Good tutorial](https://github.com/robopeak/rplidar_ros/wiki) on how to use it with ROS
 
 The whole system is powered by one 22.2V LiPo battery. 
