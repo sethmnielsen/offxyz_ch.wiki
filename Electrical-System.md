@@ -7,6 +7,7 @@
 
 ## Drive System
 * [Teensy 3.6 Microcontroller](https://smile.amazon.com/PJRC-Teensy-3-6-with-pins/dp/B01NBKW6VN/ref=sr_1_1?s=industrial&ie=UTF8&qid=1511376419&sr=1-1&keywords=teensy+3.6)
+   * See [Controller Software](https://github.com/sethmnielsen/offxyz_ch/wiki/Controller-Software) page for more info on how to use it
 * Four [Nema 23 114mm 3Nm Stepper Motor](https://smile.amazon.com/gp/product/B00PNEPW4C/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 * Four [4.2A 24-50V Stepper Motor Driver](https://smile.amazon.com/gp/product/B00DFSF9GE/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
 
