@@ -1,12 +1,11 @@
 ## Components
-* 22.2V 5000mAh LiPo Battery
-* Two DC Buck Converters 8-22V to 1-15V
-* Four 4A 9-24V Stepper Motor Drivers
-* Teensy 3.6 Microcontroller
-* Nvidia Jetson TX2
-* Orbitty Carrier Board for Jetson
-* Intel RealSense Depth Camera
-* Adafruit IMU BNO055
-* 
+* [22.2V 5000mAh LiPo Battery](https://smile.amazon.com/gp/product/B016UI8DMW/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* Two [DC Buck Converter 8-22V to 1-15V](https://smile.amazon.com/gp/product/B00C0KL1OM/ref=oh_aui_search_detailpage?ie=UTF8&psc=1)
+* Four [4.2A 24-50V Stepper Motor Driver](https://smile.amazon.com/gp/product/B00DFSF9GE/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
+* [Teensy 3.6 Microcontroller](https://smile.amazon.com/PJRC-Teensy-3-6-with-pins/dp/B01NBKW6VN/ref=sr_1_1?s=industrial&ie=UTF8&qid=1511376419&sr=1-1&keywords=teensy+3.6)
+* [Nvidia Jetson TX2 Module](https://www.arrow.com/en/products/900-83310-0001-000/nvidia)
+* [Orbitty Carrier Board for Jetson TX1/2](http://connecttech.com/product/orbitty-carrier-for-nvidia-jetson-tx2-tx1/)
+* [Intel RealSense R200 Depth Camera](https://software.intel.com/en-us/realsense/previous)
+* [Adafruit IMU BNO055](https://learn.adafruit.com/adafruit-bno055-absolute-orientation-sensor/overview)
 
-The whole system is powered by one 22.2V LiPo battery
+The whole system is powered by one 22.2V LiPo battery. 
