@@ -13,7 +13,7 @@
 * [SparkFun XBee Explorer Dongle](https://www.sparkfun.com/products/11697)
 * [SparkFun Logic Level Converter](https://www.sparkfun.com/products/12009)
 * [RPLIDAR A2 Laser Scanner](http://www.robotshop.com/en/rplidar-a2-360-laser-scanner.html)
-   * [rplidar ROS](wiki.ros.org/rplidar) package
+   * [rplidar ROS](http://wiki.ros.org/rplidar) package
    * [Good tutorial](https://github.com/robopeak/rplidar_ros/wiki) on how to use it with ROS
 
 The whole system is powered by one 22.2V LiPo battery. 
